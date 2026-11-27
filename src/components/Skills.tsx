@@ -28,7 +28,7 @@ const SKILL_GROUPS: SkillGroup[] = [
   {
     categoryKey: 3,
     icon: 'bi-database',
-    skills: ['MySQL', 'MongoDB'],
+    skills: ['MySQL', 'MongoDB', 'PostgreSQL'],
   },
   {
     categoryKey: 5,
