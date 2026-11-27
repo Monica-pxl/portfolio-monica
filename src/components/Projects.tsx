@@ -14,7 +14,7 @@ const PROJECTS: Project[] = [
     id: 'chat-retro',
     tags: ['React', 'TypeScript', 'Node.js', 'Express.js', 'Socket.IO', 'MySQL', 'Prisma', 'Vite', 'APIs REST', 'JWT'],
     github: 'https://github.com/Monica-pxl/Chat-Retro.git',
-    demo: 'https://chatretro-app.vercel.app/',
+    demo: null,
   },
   {
     id: 'hairgest',
@@ -124,7 +124,7 @@ export default function Projects() {
                   </a>
                 ) : (
                   <span className="btn btn-ghost btn--sm btn--disabled">
-                    {language === 'es' ? 'Demo próximamente' : 'Demo coming soon'}
+                    {language === 'es' ? 'Proyecto en mantenimiento temporal' : 'Project under temporary maintenance.'}
                   </span>
                 )}
               </div>
