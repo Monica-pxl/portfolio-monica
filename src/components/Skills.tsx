@@ -33,7 +33,7 @@ const SKILL_GROUPS: SkillGroup[] = [
   {
     categoryKey: 5,
     icon: 'bi-cloud-arrow-up',
-    skills: ['Vercel', 'Render', 'Aiven.io'],
+    skills: ['Vercel', 'Render', 'Neon'],
   },
   {
     categoryKey: 4,
