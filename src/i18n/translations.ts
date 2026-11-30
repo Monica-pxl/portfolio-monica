@@ -190,7 +190,7 @@ export const translations = {
           title: 'Despliegue y publicación de aplicaciones',
           description:
             'He realizado despliegues de aplicaciones web, publicando el frontend y el backend en plataformas externas y utilizando servicios de alojamiento de bases de datos.',
-          tags: ['Vercel', 'Render', 'Aiven.io'],
+          tags: ['Vercel', 'Render', 'Neon'],
         },
       ],
     },
@@ -397,7 +397,7 @@ export const translations = {
           title: 'Application deployment and publishing',
           description:
             'I have deployed web applications, publishing the frontend and backend on external platforms and using database hosting services.',
-          tags: ['Vercel', 'Render', 'Aiven.io'],
+          tags: ['Vercel', 'Render', 'Neon'],
         },
       ],
     },
