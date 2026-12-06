@@ -23,7 +23,7 @@ const SKILL_GROUPS: SkillGroup[] = [
   {
     categoryKey: 2,
     icon: 'bi-boxes',
-    skills: ['Node.js', 'Express.js', 'APIs REST', 'Socket.IO', 'JWT', 'Symfony', 'Doctrine ORM'],
+    skills: ['Node.js', 'Express.js', 'APIs REST', 'Mongoose', 'Socket.IO', 'JWT', 'Symfony', 'Doctrine ORM'],
   },
   {
     categoryKey: 3,
