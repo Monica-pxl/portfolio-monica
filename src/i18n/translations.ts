@@ -166,7 +166,7 @@ export const translations = {
         {
           title: 'Desarrollo de extensiones y herramientas internas',
           description:
-            'He desarrollado una extensión de Chrome orientada a mejorar la productividad en reuniones diarias (daily standups), utilizada dentro del entorno de la empresa.',
+            'Desarrollé una extensión de Chrome que actúa como temporizador para organizar los turnos de palabra durante las reuniones diarias (daily standups).',
           tags: [
             'Chrome Extension',
             'JavaScript',
@@ -373,7 +373,7 @@ export const translations = {
         {
           title: 'Extension and internal tool development',
           description:
-            'I developed a Chrome extension aimed at improving productivity in daily standup meetings, used within the company environment.',
+            'I developed a Chrome extension that acts as a timer to organize speaking turns during daily standups.',
           tags: [
             'Chrome Extension',
             'JavaScript',
