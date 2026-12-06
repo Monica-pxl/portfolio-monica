@@ -132,7 +132,7 @@ export const translations = {
           title: 'Prácticas Grado Medio (SMR)',
           type: 'Contrato de formación · Híbrido',
           period: 'abr. 2024 – jun. 2024',
-          tags: ['WordPress', 'Canva', 'Diseño web'],
+          tags: ['WordPress', 'Canva', 'SEO', 'Diseño web'],
           description:
             'Apoyo en proyectos web corporativos en el sector de diseño de interiores, adaptando contenido y realizando ajustes básicos de diseño con WordPress y herramientas visuales, además de tareas básicas de SEO.',
         },
@@ -339,7 +339,7 @@ export const translations = {
           title: 'SMR Internship',
           type: 'Training contract · Hybrid',
           period: 'Apr. 2024 – Jun. 2024',
-          tags: ['WordPress', 'Canva', 'Web Design'],
+          tags: ['WordPress', 'Canva', 'SEO', 'Web Design'],
           description:
             'Support in corporate web projects in the interior design sector, adapting content and making basic design adjustments with WordPress and visual tools, as well as basic SEO tasks.',
         },
