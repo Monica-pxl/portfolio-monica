@@ -116,7 +116,7 @@ export const translations = {
             'Postman',
           ],
           description:
-            'Participación en el desarrollo y mantenimiento de aplicaciones web en un entorno de logística, trabajando con React, TypeScript, Node.js y Express.js. Colaboración con el equipo técnico en el desarrollo de funcionalidades, integración de APIs REST, pruebas con Postman y desarrollo de herramientas internas.',
+            'Participación en el desarrollo y mantenimiento de aplicaciones web en un entorno de logística, trabajando con React, TypeScript, Node.js y Express.js. Colaboración con el equipo técnico en el desarrollo de funcionalidades, integración de APIs REST, pruebas con Postman y seguimiento de tareas en Jira.',
         },
         {
           id: 'exp2',
@@ -134,7 +134,7 @@ export const translations = {
           period: 'abr. 2024 – jun. 2024',
           tags: ['WordPress', 'Canva', 'Diseño web'],
           description:
-            'Apoyo en proyectos web corporativos en el sector de diseño de interiores, adaptando contenido y realizando ajustes básicos de diseño con WordPress y herramientas visuales.',
+            'Apoyo en proyectos web corporativos en el sector de diseño de interiores, adaptando contenido y realizando ajustes básicos de diseño con WordPress y herramientas visuales, además de tareas básicas de SEO.',
         },
       ],
     },
@@ -323,7 +323,7 @@ export const translations = {
             'Postman',
           ],
           description:
-            'Participated in the development and maintenance of web applications in a logistics environment, working with React, TypeScript, Node.js and Express.js. Collaborated with the technical team on feature development, REST API integration, Postman testing and internal tool development.',
+            'Participated in the development and maintenance of web applications in a logistics environment, working with React, TypeScript, Node.js and Express.js. Collaborated with the technical team on feature development, REST API integration, Postman testing and task tracking in Jira.',
         },
         {
           id: 'exp2',
@@ -341,7 +341,7 @@ export const translations = {
           period: 'Apr. 2024 – Jun. 2024',
           tags: ['WordPress', 'Canva', 'Web Design'],
           description:
-            'Support in corporate web projects in the interior design sector, adapting content and making basic design adjustments with WordPress and visual tools.',
+            'Support in corporate web projects in the interior design sector, adapting content and making basic design adjustments with WordPress and visual tools, as well as basic SEO tasks.',
         },
       ],
     },

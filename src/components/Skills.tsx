@@ -38,7 +38,7 @@ const SKILL_GROUPS: SkillGroup[] = [
   {
     categoryKey: 4,
     icon: 'bi-tools',
-    skills: ['Git', 'GitHub', 'Postman', 'VS Code', 'IntelliJ IDEA', 'Visual Studio', 'WordPress', 'Canva', 'XAMPP', 'MySQL Workbench', 'Composer', 'Prisma'],
+    skills: ['Git', 'GitHub', 'Postman', 'Jira', 'VS Code', 'IntelliJ IDEA', 'Visual Studio', 'WordPress', 'Canva', 'XAMPP', 'MySQL Workbench', 'Composer', 'Prisma'],
   },
 ];
 
